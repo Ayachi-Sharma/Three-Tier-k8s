@@ -1,0 +1,5 @@
+apiVersion: v2
+name: meditrack
+description: Three-tier MediTrack app (React, Node.js, MongoDB Atlas)
+version: 0.1.0
+appVersion: "1.0"

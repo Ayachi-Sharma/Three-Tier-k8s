@@ -1,0 +1,11 @@
+backend:
+  image: ayachisharma/meditrack-backend
+  tag: latest
+  replicas: 2
+  port: 5000
+
+frontend:
+  image: ayachisharma/meditrack-frontend
+  tag: latest
+  replicas: 2
+  port: 80

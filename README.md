@@ -109,7 +109,7 @@ npm run dev
 
 ### Option 2: Docker Compose
 
-![Docker Hub](docs/dockerhub-images.png)
+![Docker Hub](Docs/dockerhub-images.png)
 
 ```bash
 docker compose up --build
@@ -144,7 +144,7 @@ Open `http://localhost`.
 
 The project implements an automated CI/CD pipeline using **GitHub Actions, Docker Hub, Helm, and a self-hosted GitHub Actions runner**.
 
-![CI-CD Pipeline](docs/cicd-pipeline.png)
+![CI-CD Pipeline](Docs/cicd-pipeline.png)
 
 Add these repository secrets in **Settings > Secrets and variables > Actions**:
 
@@ -181,8 +181,8 @@ The deploy job needs a self-hosted runner on a machine that has `kubectl`, `helm
 
 Helm was introduced to simplify Kubernetes application deployment and manage the application's Kubernetes resources through a reusable Helm chart.
 
-![Kubernetes](docs/kubernetes-resources.png)
-![Helm](docs/helm-release.png)
+![Kubernetes](Docs/kubernetes-resources.png)
+![Helm](Docs/helm-release.png)
 
 ### How Helm Was Integrated
 
